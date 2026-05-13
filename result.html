@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="resultpre.png">
+    <title>Result</title>
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a> </li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body onload="result1()">
+    <main>
+        <section class="about-section">
+            <h1>Result</h1>
+        </section>
+    </main>
+    <section class="print2">
+        <button class="sbutton" onclick="result1()" title="Recheck">Enter Marks and check.</button>
+        <p id="result"></p>
+    </section><br><br><br>
+    <button class="button2" type="button" onclick="location.href='complex.html'" title="Return to Main Page">Return to Program page?</button>
+    <script src="series.js"></script>
+    <button class="button3" type="button" onclick="showText()" title="Explanation of Progarm">View Explanation.</button>
+    <h2 class="here" id="text1" style="display: none;">Didn't understood the code? We are here to help You!</h2>
+    <div class="explanation-container">
+        <p class="explanation" id="text" style="display: none;">Explanation: <br> 1. var sub = prompt("Enter Subject Name"); This line declares a variable sub and assigns it the value entered by the user through a prompt. The prompt function displays a dialog box that asks the user to enter the subject name,
+            and the input is stored as a string in sub.
+            <br>2. var o = prompt("Enter obtained Marks"); This line declares a variable o and assigns it the value entered by the user through a prompt. The prompt function displays a dialog box that asks the user to enter the marks they obtained, and
+            the input is stored as a string in o.
+            <br>3. var n = prompt("Enter the Pass Mark"); This line declares a variable n and assigns it the value entered by the user through a prompt. The prompt function displays a dialog box that asks the user to enter the passing marks, and the input
+            is stored as a string in n.
+            <br>4. if (o >= n) { ... };
+
+            <br> &#8227;This line starts an if statement that checks if the obtained marks o are greater than or equal to the pass mark n.
+            <br> &#8227;{ document.write("You are Pass in " + sub + " with " + o + " Mark(s)"); }<br> If the condition o >= n is true, this block writes the message "You are Pass in [subject] with [obtained marks] Mark(s)" to the document. It indica tes
+            that the user has passed the subject.<br>5. else { ... }<br> &#8227;This line starts the else block that executes if the condition o >= n is false.<br> &#8227;{ document.write("You are Fail in " + sub + " with " + o + " Mark(s)"); } <br> If
+            the condition o >= n is false, this block writes the message "You are Fail in [subject] with [obtained marks] Mark(s)" to the document. It indicates that the user has failed the subject. </p>
+        <img class="explanationimg" id="explanationImage" src="result.png" alt="Explanation Image" style="display: none;">
+    </div>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+    <script src="complex.js"></script>
+</body>
+
+</html>

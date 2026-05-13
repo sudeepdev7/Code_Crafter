@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="js.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <title>JavaScript</title>
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <link href="learn.css" rel="stylesheet">
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a> </li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <main>
+        <section class="about-section">
+            <h1>JavaScript</h1>
+        </section>
+        <section class="contentl">
+            <h2>Introduction to JavaScript</h2>
+            <p>JavaScript is a versatile programming language used to make web pages interactive. It is an essential technology of the web, alongside HTML and CSS, and is widely used for web development. JavaScript enables dynamic content, control of multimedia,
+                and interactive animations, enhancing user experience.</p>
+        </section>
+        <section class="contentl">
+            <h2>JavaScript Structure</h2>
+            <p>JavaScript programs consist of a sequence of statements to be executed by the browser. Variables, functions, loops, and conditional statements are key components of JavaScript structure.</p>
+            <div class="example">
+                <h3>Example:</h3>
+                <code>
+                    &lt;script&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;var x = 5;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;var y = 6;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;var z = x + y;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;console.log(z);<br>
+                    &lt;/script&gt;
+                </code>
+            </div>
+        </section>
+        <section class="contentl">
+            <h2>JavaScript Tags and Attributes</h2>
+            <p>JavaScript is integrated into HTML using the <span class="highlight">&lt;script&gt;</span> tag. It can be included directly within the HTML file or as an external file linked using the <span class="highlight">src</span> attribute.</p>
+            <div class="example">
+                <h3>Internal JavaScript:</h3>
+                <code>
+                    &lt;script&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;document.getElementById("demo").innerHTML = "Hello JavaScript!";<br>
+                    &lt;/script&gt;
+                </code>
+                <h3>External JavaScript:</h3>
+                <code>
+                    &lt;script src="script.js"&gt;&lt;/script&gt;
+                </code>
+            </div>
+        </section>
+        <section class="contentl">
+            <h2>JavaScript Features</h2>
+            <p>JavaScript offers a broad range of features that make web development powerful and flexible. Some key features include:</p>
+            <ul>
+                <li><strong>Dynamic Typing:</strong> Variables can hold different types of values without specifying the type.</li>
+                <li><strong>First-Class Functions:</strong> Functions are treated as first-class objects, meaning they can be assigned to variables, passed as arguments, and returned from other functions.</li>
+                <li><strong>Event Handling:</strong> JavaScript can respond to user actions like clicks, form submissions, and mouse movements.</li>
+                <li><strong>Asynchronous Programming:</strong> JavaScript supports asynchronous operations using callbacks, promises, and async/await.</li>
+                <li><strong>DOM Manipulation:</strong> JavaScript can dynamically manipulate the HTML Document Object Model (DOM) to change content and structure on the fly.</li>
+                <li><strong>Browser APIs:</strong> JavaScript provides access to various browser APIs for tasks like geolocation, local storage, and canvas drawing.</li>
+            </ul>
+        </section>
+        <section class="contentl">
+            <h2>Best Practices of JavaScript</h2>
+            <p>To write efficient and maintainable JavaScript, consider the following best practices:</p>
+            <ul>
+                <li>Use <strong>const</strong> and <strong>let</strong> instead of <strong>var</strong> to declare variables for better block-scoping.</li>
+                <li>Keep functions small and focused on a single task for better readability and reusability.</li>
+                <li>Use meaningful and descriptive names for variables and functions.</li>
+                <li>Avoid global variables by using local scope or IIFE (Immediately Invoked Function Expressions).</li>
+                <li>Leverage ES6+ features like arrow functions, template literals, and destructuring for cleaner and more concise code.</li>
+                <li>Use strict mode by adding <code>"use strict";</code> at the beginning of your scripts to enforce stricter parsing and error handling.</li>
+                <li>Handle errors gracefully using try-catch blocks and provide meaningful error messages.</li>
+            </ul>
+        </section><br><br>
+        <section class="quizaleart">
+            <h4> Are You an Expert? Check your JavaScript Knowledge!</h4><br>
+            <button type="button" onclick="js()" title="Play JavaScript Quiz">Lets Check!</button>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+    <script src="quiz.js"></script>
+</body>
+
+</html>

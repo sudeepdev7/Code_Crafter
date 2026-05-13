@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="code.png">
+    <title>CodeCrafters - Your Coding Journey Begins Here</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="bodyhome.css" rel="stylesheet">
+    <link href="./css/base/base.css" rel="stylesheet">
+    <link href="./css/bodyabout.css" rel="stylesheet">
+    <style>
+        .image-container {
+            position: relative;
+            display: inline-block;
+        }
+        
+        #img1 {
+            border-radius: 10px;
+            width: 700px;
+            height: auto;
+            transition: opacity 1s ease-in-out;
+            opacity: 1;
+        }
+        
+        .button-container {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+        }
+        
+        .button-container button {
+            background-color: rgba(0, 0, 0, 0.5);
+            border: none;
+            color: white;
+            padding: 10px;
+            cursor: pointer;
+        }
+        
+        .quizbanner {
+            display: flex;
+            align-items: flex-start;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html#home">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="#home" title="HomePage">Home</a></li>
+                <li><a href="#about" title="AboutUs">About</a></li>
+                <li><a href="#explore" title="Explore Many Codes">Explore</a></li>
+                <li><a href="#learn" title="Learn About Programming Concept">Learn</a></li>
+                <li><a href="#contact" title="ContactUs">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="qu">
+            <h2> Make it work, make it right, make it fast.</h2>
+        </section>
+        <section id="home" class="hero">
+            <h1>Welcome to CodeCrafters</h1>
+            <p>Your journey to becoming a coding master starts here!</p>
+            <a href="#explore" class="cta-button" title="Explore Codes">Start Exploring</a>
+        </section>
+        <section id="explore">
+            <h2>Explore Here</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="./images/series.jpg" alt="Number Series" height="300">
+                    <h3>Number Series</h3>
+                    <p>Explore various number series and their patterns.</p>
+                    <a href="series.html" class="button" title="Explore Number Series">Explore</a>
+                </div>
+                <div class="card">
+                    <img src="./images/Patterns.png" alt="Number/Text Patterns" height="300">
+                    <h3>Number/Text Patterns</h3>
+                    <p>Discover interesting patterns in numbers and text.</p>
+                    <a href="patterns.html" class="button" title="Explore Patterns">Explore</a>
+                </div>
+                <div class="card">
+                    <img src="./images/others.png" alt="Creative Coding" height="300">
+                    <h3>Creative Ones</h3>
+                    <p>Unleash your creativity with unique coding challenges.</p>
+                    <a href="complex.html" class="button" title="Explore OtherPrograms">Explore</a>
+                </div>
+            </div>
+        </section>
+        <section id="learn">
+            <h2>Learn Here</h2>
+            <div class="card-container">
+                <div class="card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML
+                        <a href="location.html.html"> </a>
+                    </h3>
+                    <p>Master the fundamentals of web structure with HTML.</p>
+                    <a href="html.html" class="button" title="Learn HTML">Learn </a>
+                </div>
+                <div class="card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS</h3>
+                    <p>Style your web pages and create stunning designs with CSS.</p>
+                    <a href="css.html" class="button" title="Learn CSS">Learn </a>
+                </div>
+                <div class="card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <p>Add interactivity and dynamic features to your websites.</p>
+                    <a href="js.html" class="button" title="Learn JS">Learn </a>
+                </div>
+                <div class="card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <p>Master the fundamentals of web structure with HTML.</p>
+                    <a href="#home" class="button">Learn </a>
+                </div>
+                <div class="card">
+                    <i class="fa-brands fa-node"></i>
+                    <h3>Nodejs</h3>
+                    <p>Style your web pages and create stunning designs with CSS.</p>
+                    <a href="#home" class="button">Learn </a>
+                </div>
+                <div class="card">
+                    <i class="fa-brands fa-rust"></i>
+                    <h3>Rust</h3>
+                    <p>Add interactivity and dynamic features to your websites.</p>
+                    <a href="#home" class="button">Learn </a>
+                </div>
+            </div>
+            <h2>Quizes!</h2>
+            <section class="quizbanner">
+                <section class="quizfact">
+                    <div class="card-container">
+                        <div class="card">
+                            <img src="quiz.jpg" alt="QuizPhoto" height="300">
+                            <h3>Play Quizes</h3>
+                            <p>Unlock new realms of knowledge and sharpen your mind take on quizzes to enhance your learning journey!</p>
+                            <a href="quiz.html" class="button" title="PlayQuizes">Start Quiz</a>
+                        </div>
+                        <section class="suffle">
+                            <div class="image-container">
+                                <img src="cssquiz.png" id="img1">
+                                <div class="button-container">
+                                    <button type="button" id="prev" onclick="prevImage()">&#8592;</button>
+                                    <button type="button" id="next" onclick="nextImage()">&#8594;</button>
+                                </div>
+                            </div>
+
+                            <script type="text/javascript">
+                                var images = ["cssquiz.png", "htmlfact.jpg", "javafact.png"];
+                                var index = 0;
+
+                                function nextImage() {
+                                    var img = document.getElementById('img1');
+                                    img.style.opacity = 0;
+                                    setTimeout(function() {
+                                        index = (index + 1) % images.length;
+                                        img.src = images[index];
+                                        img.style.opacity = 1;
+                                    }, 1000);
+                                }
+
+                                function prevImage() {
+                                    var img = document.getElementById('img1');
+                                    img.style.opacity = 0;
+                                    setTimeout(function() {
+                                        index = (index - 1 + images.length) % images.length;
+                                        img.src = images[index];
+                                        img.style.opacity = 1;
+                                    }, 1000);
+                                }
+                            </script>
+                        </section>
+                    </div>
+                </section>
+            </section>
+            <section id="about" class="about-section">
+                <h1>About Us</h1>
+                <p>Welcome to CodeCrafters, where passion meets programming! We are dedicated to empowering individuals on their coding journey, providing comprehensive resources and expert guidance to help you master the art of programming. Our team of
+                    experienced developers and educators is committed to making coding accessible, engaging, and enjoyable for everyone.</p>
+            </section>
+            <section class="teammember">
+                <h2>Meet Our Team</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="maleprofile.png" height="150px" width="150px" style="border-radius: 9px;" alt="profile">
+                        <h3>Sudeep Devkota</h3>
+                        <p>Front End Programmer.</p>
+                        <p>devkotasudeep615@gmail.com</p>
+                    </div>
+                    <div class="card">
+                        <img src="femaleprofile.png" height="150px" width="150px" style="border-radius: 9px;" alt="profile">
+                        <h3>Amisa Subedi</h3>
+                        <p>CSS Specialist</p>
+                        <p>amisaasubedi123@gmail.com</p>
+                    </div>
+                    <div class="card">
+                        <img src="maleprofile.png" height="150px" width="150px" style="border-radius: 9px;" alt="profile">
+                        <h3>Mausam Bhandari</h3>
+                        <p>UI Enhancement</p>
+                        <p>mausamb58@gmail.com</p>
+                    </div>
+                    <div class="card">
+                        <img src="maleprofile.png" height="150px" width="150px" style="border-radius: 9px;" alt="profile">
+                        <h3>Prabesh Magar</h3>
+                        <p>UX Enhancement</p>
+                        <p>prabeshmgr87@gmail.com</p>
+                    </div>
+                    <div class="card">
+                        <img src="maleprofile.png" height="150px" width="150px" style="border-radius: 9px;" alt="profile">
+                        <h3>Shekhar Baral</h3>
+                        <p>Visaual Enhancement</p>
+                        <p>rozall58@gmail.com</p>
+                    </div>
+                    <div class="card">
+                        <img src="maleprofile.png" height="150px" width="150px" style="border-radius: 9px;" alt="profile">
+                        <h3>Ismaran Roka</h3>
+                        <p>UI Enhancement</p>
+                        <p>ismaran58@gmail.com</p>
+                    </div>
+            </section>
+            <section id="contact">
+                <h1>Contact Us</h1>
+                <form>
+                    <h3>Interested in Learning?</h3>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Do you have basic knowledge?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="knowledge" value="yes"> Yes</label>
+                            <label><input type="radio" name="knowledge" value="no"> No</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Interested Course(s):</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="course" value="html"> HTML</label>
+                            <label><input type="checkbox" name="course" value="css"> CSS</label>
+                            <label><input type="checkbox" name="course" value="js"> JavaScript</label>
+                            <label><input type="checkbox" name="course" value="python"> Python</label>
+                            <label><input type="checkbox" name="course" value="nodejs"> Node.js</label>
+                            <label><input type="checkbox" name="course" value="rust"> Rust</label>
+                        </div>
+
+                    </div>
+                    <div class="form-group">
+                        <label for="degree">Any online degree related to this course? (optional)</label>
+                        <input type="file" id="degree" name="degree">
+                    </div>
+                    <button type="submit" title="SubmitForm">Submit</button>
+                </form>
+            </section>
+
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

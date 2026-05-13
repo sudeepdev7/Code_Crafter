@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="quiz.jpg">
+    <title>Quiz</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <link href="bodyhome.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a></li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="about-section">
+            <h2 class="quiz">Hey Learners, are you Ready for quiz?</h2>
+        </section>
+
+        <section id="contact">
+
+            <form>
+                <h3>Please fill out this form before starting quiz.</h3>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                </div>
+                <div class="form-group">
+                    <label>Start Quiz for?</label>
+                    <label>Note: Please Select One at a time.</label>
+                    <div class="option">
+                        Html:
+                        <input type="checkbox" id="htmlCheckbox"> CSS:
+                        <input type="checkbox" id="cssCheckbox"> JavaScript:
+                        <input type="checkbox" id="jsCheckbox">
+                    </div>
+                </div>
+                <section class="ready" id="ready">
+
+                    <button id="htmlButton" class="disabled" disabled onclick="html()">HTML</button>
+                    <br>
+                    <button id="cssButton" class="disabled" disabled onclick="css()">CSS</button>
+                    <br>
+                    <button id="jsButton" class="disabled" disabled onclick="js()">JavaScript</button>
+                </section>
+            </form>
+        </section>
+
+        </section>
+    </main>
+    <script src="quiz.js">
+    </script>
+
+    <br><br><br>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+    <script src="complex.js"></script>
+</body>
+
+</html>

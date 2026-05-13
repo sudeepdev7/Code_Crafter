@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="revpre.png">
+    <title>Reverse Number</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a> </li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body onload="rev()">
+    <main>
+        <section class="about-section">
+            <h1>Reverse Number</h1>
+        </section>
+    </main>
+    <section class="print2">
+        <button class="sbutton" onclick="rev()" title="Reverse of New Number">Enter Number and Find its Reverse.</button>
+        <p id="result"></p>
+    </section><br><br><br>
+    <button class="button2" type="button" onclick="location.href='complex.html'" title="Return to Main Page">Return to Program page?</button>
+    <script src="series.js"></script>
+    <button class="button3" type="button" onclick="showText()" title="Explanation of Progarm">View Explanation.</button>
+    <h2 class="here" id="text1" style="display: none;">Didn't understood the code? We are here to help You!</h2>
+    <div class="explanation-container">
+        <p class="explanation" id="text" style="display: none;">Explanation: <br> 1. var n = prompt("Enter a Number"); This line declares a variable n and assigns it the value entered by the user through a prompt. The prompt function displays a dialog box that asks the user to enter a number, and the input
+            is stored as a string in n. This number is the one we will reverse.
+            <br>2. var a = n; This line declares a variable a and assigns it the value of n. This is done to preserve the original value of n for later use in the output since n will be modified in the loop.
+            <br>3. var sum = 0; This line declares a variable sum and initializes it to 0. This variable will be used to store the reversed number.
+            <br>4. while (n != 0) { ... }; This line starts a while loop that continues to execute as long as n is not equal to 0. The loop processes each digit of n to construct the reversed number.
+            <br>5. var r = n % 10; Inside the loop, this line declares a variable r and assigns it the remainder of the division of n by 10 using the modulus operator %. This operation extracts the last digit of n.
+            <br>6. sum = sum * 10 + r; This line updates sum by multiplying the current value of sum by 10 and then adding r. This effectively shifts the digits of sum to the left and adds the new digit r at the rightmost position.
+            <br>7. n = parseInt(n / 10); This line updates n by dividing it by 10 and using the parseInt function to convert the result to an integer. This effectively removes the last digit from n.
+            <br>8. document.write("The Reverse of the Number " + a + " is " + sum);<br>After the loop completes, this line writes the final result to the document. The document.write function outputs a string that includes the original number a and its
+            reversed version sum. It effectively displays the message "The Reverse of the Number [a] is [sum]" on the webpage. </p>
+        <img class="explanationimg" id="explanationImage" src="rev.png" alt="Explanation Image" style="display: none;">
+    </div>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+    <script src="complex.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="./images/Patterns.png">
+    <title>Pattern Four</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a> </li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <main>
+        <section class="about-section">
+            <h1>Pattern Three</h1>
+        </section>
+    </main>
+    <section class="print">
+        <script type="text/JavaScript">
+            var str = "NEPAL"; var i = 0; do { var j = i; do { document.write(str[j] + " "); j++; } while (j
+            < str.length); document.write( "<br>"); i++; } while (i < str.length); </script>
+    </section><br><br><br>
+    <button class="button2" type="button" onclick="location.href='patterns.html'" title="Return to Pattern Page">Return to Patterns?</button>
+    <script src="series.js"></script>
+    <button class="button3" type="button" onclick="showText()" title="Explanation of Progarm">View Explanation.</button>
+    <h2 class="here" id="text1" style="display: none;">Didn't understood the code? We are here to help You!</h2>
+    <div class="explanation-container">
+        <p class="explanation" id="text" style="display: none;">Explanation: <br> 1. var str = "NEPAL"; This line declares a variable str and assigns it the string value "NEPAL". This string will be used to print characters from the word "NEPAL" in a pattern.
+            <br>2. var i = 0; This line declares a variable i and initializes it to 0. This variable is used as a counter in the outer do...while loop, representing the starting index for each line of output.
+            <br>3. Outer do...while loop (do { ... } while (i
+            < str.length);) This loop repeats the code block inside it at least once and continues to execute as long as i is less than the length of the string str. This loop controls the starting position for each line and iterates through the length of the string.
+                <br>4. var j = i; Inside the outer loop, this line declares a variable j and initializes it to the current value of i. This variable is used as a counter in the inner do...while loop, representing the current index of the character being printed.
+                <br>5. Inner do...while loop (do { ... } while (j
+                < str.length);) This loop repeats the code block inside it at least once and continues to execute as long as j is less than the length of the string str. This loop prints characters from the current starting position i to the end of the string. <br>6. document.write(str[j] + " "); Inside the inner loop, this line writes the character at index j of the string str followed by a space to the document. The document.write function outputs the value directly to the HTML document. Each
+                    iteration of the inner loop prints one character from the current starting position to the end of the string.
+                    <br>7. j++; This line increments the value of j by 1 after each iteration of the inner loop. This ensures that the next character in the string is printed in the subsequent iteration.
+                    <br> 8. document.write("&lt;br&gt;"); After the inner loop completes, this line writes a line break (&lt;br&gt;) to the document to move to the next line. This separates the output of each iteration of the outer loop, creating a new
+                    line of characters.
+                    <br>9. i++; This line increments the value of i by 1 after each iteration of the outer loop. This ensures that the starting position for the next line moves to the next character in the string.</p>
+        <img class="explanationimg" id="explanationImage" src="pattern4.png" alt="Explanation Image" style="display: none;">
+    </div>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

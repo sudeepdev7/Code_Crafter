@@ -1,0 +1,16 @@
+body{
+    background-color: rgb(180, 177, 173);
+}
+#head{
+    background-color:rgb(132, 141, 141);
+}
+
+.banner{
+    align-self:center;
+}
+
+.terms{
+    text-align: left;
+   
+}
+  

@@ -1,0 +1,74 @@
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="./images/series.jpg">
+    <title> Geometric Series</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a> </li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <main>
+        <section class="about-section">
+            <h1>Geometric Series</h1>
+        </section>
+    </main>
+    <section class="print2">
+        <button class="sbutton" onclick="location.href='series6.html'" title="Retry New Seires">Try New Series.</button><br>
+        <script type="text/JavaScript">
+            var a= parseInt (prompt (" Enter the beginning digit for Series ")); var n = parseInt (prompt (" Enter the limit for Series ")); var d=parseInt (prompt (" Enter the ratio for Series ")); var j=" "; for(var a;a
+            <=n;a=a*d) document.write(a,j); </script>
+    </section><br><br><br>
+    <button class="button2" type="button" onclick="location.href='series.html'" title="Return Series Page">Return to Series?</button>
+    <script src="series.js"></script>
+    <button class="button3" type="button" onclick="showText()" title="Explanation of the Program">View Explanation.</button>
+    <h2 class="here" id="text1" style="display: none;">Didn't understood the code? We are here to help You!</h2>
+    <div class="explanation-container">
+        <p class="explanation" id="text" style="display: none;">Explanation: <br> 1.var a = parseInt(prompt("Enter the beginning digit for Series")); This line declares a variable a and assigns it the integer value entered by the user through a prompt. The prompt function displays a dialog box that asks the
+            user to enter the beginning digit for the series, and the parseInt function converts the entered value to an integer. This variable a represents the starting number of the series.
+            <br>2.var n = parseInt(prompt("Enter the limit for Series")); This line declares a variable n and assigns it the integer value entered by the user through a prompt. The prompt function displays a dialog box that asks the user to enter the
+            limit for the series, and the parseInt function converts the entered value to an integer. This variable n represents the upper limit for the series.
+            <br> 3. var d = parseInt(prompt("Enter the ratio for Series")); This line declares a variable d and assigns it the integer value entered by the user through a prompt. The prompt function displays a dialog box that asks the user to enter the
+            ratio for the series, and the parseInt function converts the entered value to an integer. This variable d represents the common ratio between consecutive terms in the geometric series.
+            <br>4.var j = " "; This line declares a variable j and assigns it a space string " ". This variable is used to format the output by adding a space between each number in the series.
+            <br>5.for (var a; a
+            <=n ; a=a * d) { document.write(a, j); } This line starts a for loop that initializes a (the starting number of the series) and continues to iterate as long as a is less than or equal to n (the limit of the series). In each iteration, a is multiplied
+                by d (the ratio between consecutive terms), producing a geometric series. The loop outputs the current value of a followed by the space j using the document.write function.</p>
+                <img class="explanationimg" id="explanationImage" src="geo.png" alt="Explanation Image" style="display: none;">
+    </div>
+    </div>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

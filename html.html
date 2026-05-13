@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="html.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <title>HTML</title>
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <link href="learn.css" rel="stylesheet">
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a> </li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <main>
+        <section class="about-section">
+            <h1>HTML</h1>
+        </section>
+        <section class="contentl">
+            <h2>Introduction to HTML</h2>
+            <p>HTML (HyperText Markup Language) is the standard language used to create web pages. It structures content and elements on a webpage, and is the foundation of web development.</p>
+
+        </section>
+        <section class="contentl">
+            <h2>HTML Structure</h2>
+            <p class="l">A basic HTML document starts with a declaration <code>&lt;!DOCTYPE html&gt;</code> and contains the root element <code>&lt;html&gt;</code>. It typically has two parts: <code>&lt;head&gt;</code> and <code>&lt;body&gt;</code>.</p>
+            <img src="htmlst.png" height="250">
+        </section>
+        <section class="contentl">
+            <h2>HTML Tags</h2>
+            <p>HTML uses tags to define elements. Some common tags include:</p>
+            <ul>
+                <li>Heading tags: <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code></li>
+                <li>Paragraphs: <code>&lt;p&gt;</code></li>
+                <li>Links: <code>&lt;a&gt;</code></li>
+                <li>Images: <code>&lt;img&gt;</code></li>
+                <li>Lists: <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;li&gt;</code></li>
+            </ul>
+        </section>
+        <section class="contentl">
+            <h2>HTML Attributes</h2>
+            <p>Attributes provide additional information about HTML elements. Common attributes include:</p>
+            <ul>
+                <li><code>id</code> - a unique identifier for an element</li>
+                <li><code>class</code> - used to apply CSS styles</li>
+                <li><code>src</code> - for image URLs in <code>&lt;img&gt;</code></li>
+                <li><code>href</code> - for links in <code>&lt;a&gt;</code></li>
+                <li><code>alt</code> - alternative text for images</li>
+            </ul>
+        </section>
+        <section class="contentl">
+            <h2>HTML5 Features</h2>
+            <p>HTML5 introduces new semantic elements and features like:</p>
+            <ul>
+                <li>New elements: <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;footer&gt;</code></li>
+                <li>Media tags: <code>&lt;video&gt;</code>, <code>&lt;audio&gt;</code></li>
+                <li>Improved form elements: <code>&lt;input type="email"&gt;</code>, <code>&lt;input type="date"&gt;</code></li>
+            </ul>
+        </section>
+        <section class="contentl">
+            <h2>Forms and User Input</h2>
+            <p>Forms allow user input via elements like <code>&lt;form&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;select&gt;</code>, and <code>&lt;button&gt;</code>. Here’s an example:</p>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br>
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+        <section class="contentl">
+            <h2>HTML Best Practices</h2>
+            <ul>
+                <li>Use semantic HTML for clarity and accessibility.</li>
+                <li>Properly nest and close HTML tags.</li>
+                <li>Avoid deprecated tags like <code>&lt;font&gt;</code> and <code>&lt;center&gt;</code>.</li>
+            </ul>
+        </section>
+        <section class="contentl">
+            <h2>HTML and CSS Integration</h2>
+            <p>HTML can be styled using CSS. You can link an external stylesheet with the <code>&lt;link&gt;</code> tag or use inline and internal styles with the <code>&lt;style&gt;</code> tag.</p>
+            <pre class="example"><code>
+            /* Example CSS */
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f0f0f0;
+            }
+            </code></pre>
+        </section>
+        <section class="contentl">
+            <h2>HTML and JavaScript Integration</h2>
+            <p>JavaScript can be added to HTML to make pages interactive. You can include JS in a webpage using the <code>&lt;script&gt;</code> tag.</p>
+            <div class="example">
+                <h3>Internal JavaScript:</h3>
+                <code>
+                    &lt;script&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;document.getElementById("demo").innerHTML = "Hello JavaScript!";<br>
+                    &lt;/script&gt;
+                </code>
+                <h3>External JavaScript:</h3>
+                <code>
+                    &lt;script src="script.js"&gt;&lt;/script&gt;
+                </code>
+            </div>
+        </section><br><br>
+        <section class="quizaleart">
+            <h4> Are You an Expert? Check your HTML Knowledge!</h4><br>
+            <button type="button" onclick="html()" title="Play HTML Quiz">Lets Check!</button>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+    <script src="quiz.js"></script>
+</body>
+
+</html>

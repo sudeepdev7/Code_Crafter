@@ -1,0 +1,87 @@
+
+/* Main content */
+main {
+    margin-top: 80px;
+    padding: 2rem;
+}
+
+.about-section {
+    max-width: 800px;
+    margin: 0 auto 4rem;
+    text-align: center;
+    padding: 2rem;
+}
+
+.about-section h1 {
+    color: #FFAD60;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.about-section p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+}
+
+/* design section */
+.design-section h2 {
+    text-align: center;
+    color: #FFAD60;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+}
+
+.design {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.design-member {
+    background-color: #1F2833;
+    border-radius: 10px;
+    padding: 2rem;
+    text-align: center;
+    width: 300px;
+    transition: transform 0.3s ease;
+}
+
+.design-member:hover {
+    transform: translateY(-10px);
+}
+
+.design-member img {
+    width: 170px;
+    height: 150px;
+    border-radius: 17%;
+    margin-bottom: 1rem;
+    object-fit: fill;
+}
+
+.design-member h3 {
+    color: #FFAD60;
+    margin-bottom: 0.5rem;
+}
+
+.design-member p {
+    margin-bottom: 0.5rem;
+}
+#about {
+    padding-top: 80px; /* Adds space to prevent header overlap */
+}
+button{
+    background-color: #18f98f;
+    border: none;
+    border-radius: 7px;
+    padding: 1%;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 14px;
+}
+button:hover {
+    transform: translateY(-3px);
+    motion: auto;
+}

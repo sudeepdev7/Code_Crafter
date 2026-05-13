@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="./images/series.jpg">
+    <title>Even Series</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <style>
+
+    </style>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a> </li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <main>
+        <section class="about-section">
+            <h1>Even Number Series</h1>
+        </section>
+    </main>
+    <section class="print2">
+        <button class="sbutton" onclick="location.href='series4.html'" title="Retry New Seires">Try New Series.</button><br>
+        <script type="text/JavaScript">
+            var n=parseInt(prompt("Enter limit for Series")); var j=" "; for(var i=2;i
+            <=n;i=i+2) { document.write(i,j); } </script>
+    </section><br><br><br>
+    <button class="button2" type="button" onclick="location.href='series.html'" title="Return Series Page">Return to Series?</button>
+    <script src="series.js"></script>
+    <button class="button3" type="button" onclick="showText()" title="Explanation of the Program">View Explanation.</button>
+    <h2 class="here" id="text1" style="display: none;">Didn't understood the code? We are here to help You!</h2>
+    <div class="explanation-container">
+        <p class="explanation" id="text" style="display: none;">Explanation: <br> 1.var n = parseInt(prompt("Enter limit for Series")); This line declares a variable n and assigns it the integer value entered by the user through a prompt. The prompt function displays a dialog box asking the user to input a
+            number, which is stored as a string. The parseInt function converts this string to an integer. The value of n represents the upper limit for the series of even numbers to be generated.
+            <br>2.var j = " "; This line declares a variable j and assigns it a space string " ". This variable is used to format the output by adding a space between each number in the series.
+            <br>3.for (var i = 2; i
+            <=n ; i=i + 2) { ... } This line starts a for loop that will iterate from 2 to the value of n (the number entered by the user). The loop increments i by 2 after each iteration (i=i + 2), thus generating a series of even numbers. <br>4.document.write(i, j); Inside the loop, this line writes the value of i followed by the value of j (a space) to the document. The document.write function outputs the value directly to the HTML document. Each iteration of the loop prints the
+                next even number in the series, separated by a space. </p>
+        <img class="explanationimg" id="explanationImage" src="series4.png" alt="Explanation Image" style="display: none;">
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

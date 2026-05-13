@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="./images/Patterns.png">
+    <title>Pattern One</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a> </li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <main>
+        <section class="about-section">
+            <h1>Pattern One.</h1>
+        </section>
+    </main>
+    <section class="print">
+        <script type="text/JavaScript">
+            var i = 5; a=" "; do { var j = 1; do { document.write(j,a ); j++; } while (j
+            <=i ); document.write( "<br>"); i--; } while (i>= 1);
+        </script>
+    </section><br><br><br>
+    <button class="button2" type="button" onclick="location.href='patterns.html'" title="Return to Pattern Page">Return to Patterns?</button>
+    <script src="series.js"></script>
+    <button class="button3" type="button" onclick="showText()" title="Explanation of Progarm">View Explanation.</button>
+    <h2 class="here" id="text1" style="display: none;">Didn't understood the code? We are here to help You!</h2>
+    <div class="explanation-container">
+        <p class="explanation" id="text" style="display: none;">Explanation: <br> 1. var i = 5; This line declares a variable i and initializes it to 5. This variable is used as a counter in the outer do...while loop. The value of i decreases with each iteration, controlling how many times the inner loop executes.
+            <br>2. var a = " "; This line declares a variable a and assigns it a space string " ". This variable is used to format the output by adding a space between each number in the series.
+            <br>3. do { ... } while (i >= 1); This block represents the outer do...while loop. It executes the code block inside it at least once and continues to execute it as long as the condition i >= 1 is true. The loop decreases the value of i with
+            each iteration.
+            <br>4. var j = 1; Inside the outer loop, this line declares a variable j and initializes it to 1. This variable is used as a counter in the inner do...while loop.
+            <br>5. do { ... } while (j
+            <=i ); This block represents the inner do...while loop. It executes the code block inside it at least once and continues to execute it as long as the condition j <=i is true. The loop increments the value of j with each iteration. <br>6. document.write(j, a); Inside the inner loop, this line writes the value of j followed by a space a to the document. The document.write function outputs the value directly to the HTML document.
+                <br>7. j++; This line increments the value of j by 1 after each iteration of the inner loop.
+                <br>8. document.write("&lt;br&gt;"); After the inner loop completes, this line writes a line break (<code>&lt;br&gt;</code>) to the document to move to the next line. This separates the output of each iteration of the outer loop.
+                <br>9. i--; This line decrements the value of i by 1 after each iteration of the outer loop.</p>
+        <img class="explanationimg" id="explanationImage" src="pattern1.png" alt="Explanation Image" style="display: none;">
+    </div>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

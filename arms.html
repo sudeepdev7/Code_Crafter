@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="armpre.png">
+    <title>Armstrong Number</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a></li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body onload="arm()">
+    <main>
+        <section class="about-section">
+            <h1>Armstrong Number</h1>
+        </section>
+    </main>
+    <section class="print2">
+        <button class="sbutton" onclick="arm()" title="Check New Number">Enter Number And Check</button>
+        <p id="result"></p>
+    </section>
+    <br><br><br>
+    <button class="button2" type="button" onclick="location.href='complex.html'" title="Return to Main Page">Return to Program page?</button>
+    <button class="button3" type="button" onclick="showText()" title="Explanation of Progarm">View Explanation.</button>
+    <h2 class="here" id="text1" style="display: none;">Didn't understood the code? We are here to help You!</h2>
+    <div class="explanation-container">
+        <p class="explanation" id="text" style="display: none;">Explanation: <br>1. var n = prompt("Enter a Number");: This line declares a variable n and assigns it the number entered by the user. The prompt function displays a dialog box that asks the user to enter a number, and the input is stored as a
+            string in n.<br> 2.var a = n;: This line declares a variable a and assigns it the value of n. This stores the original number for later comparison after modifications to n.<br> 3.var sum = 0;: This line declares a variable sum and initializes
+            it to 0. This variable will accumulate the sum of the cubes of the digits of the original number.<br> 4.while (n != 0): This line starts a while loop that continues executing as long as n is not equal to 0. This loop processes each digit of
+            the number individually.
+            <br> &#8227; var r = n % 10;: Inside the loop, this line declares a variable r and assigns it the value of n % 10. The modulus operator % returns the remainder of the division of n by 10, which effectively extracts the last digit of n.<br>            &#8227; sum += r * r * r;: This line adds the cube of the digit r to sum. The += operator adds the value of r * r * r to the current value of sum.<br> &#8227; n = parseInt(n / 10);: This line updates n by removing its last digit. The division
+            by 10 shifts the decimal point one place to the left, and parseInt truncates the decimal, converting n to an integer.<br> 5.if (sum == a): After the loop completes, this line checks if sum (the sum of the cubes of the digits) is equal to a
+            (the original number).<br>&#8227; document.write(a + ": is Armstrong Number");: If sum equals a, this line writes to the document that the number is an Armstrong number.<br> &#8227; else { document.write(a + ": is Not an Armstrong Number");
+            }: If sum does not equal a, this line writes to the document that the number is not an Armstrong number.</p>
+        <img class="explanationimg" id="explanationImage" src="arm.png" alt="Explanation Image" style="display: none;">
+    </div>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+    <script src="complex.js"></script>
+    <script src="series.js"></script>
+</body>
+
+</html>

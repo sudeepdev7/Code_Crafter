@@ -1,0 +1,130 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #F8F8F2;
+  background-color: #272727; /* Dark background */
+}
+
+/* Header and Navigation */
+header {
+  background-color: #1F2833; /* Darker background */
+  color: #FFEEAD; /* Lighter text for contrast */
+  padding: 1rem 0;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #FFAD60; /* Warm highlight color */
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 1.5rem;
+}
+
+nav ul li a {
+  color: #F8F8F2;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #FFAD60; /* Hover color matching logo */
+}
+
+/* Footer */
+/* Footer */
+footer {
+  background-color: #1F2833; /* Dark background */
+  color: #F8F8F2; /* Light text */
+  padding: 2rem 0; /* Increased padding for better spacing */
+  text-align: center;
+  margin-top: 4rem; /* Added margin to create spacing from content */
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+footer p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.social-links {
+  margin-bottom: 1rem;
+}
+
+.social-icon {
+  margin: 0 1rem;
+  color: #FFAD60; /* Warm highlight color for icons */
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #FFEEAD; /* Lighter hover color */
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.footer-links a {
+  margin: 0 1rem;
+  color: #F8F8F2; /* Light text */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #FFAD60; /* Warm hover color for links */
+}
+
+@media (max-width: 768px) {
+  footer {
+      padding: 1rem 0;
+  }
+
+  .footer-links {
+      flex-direction: column;
+  }
+
+  .footer-links a {
+      margin: 0.5rem 0;
+  }
+
+  .social-links {
+      margin-bottom: 1rem;
+  }
+}
+

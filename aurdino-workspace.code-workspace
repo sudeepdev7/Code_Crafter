@@ -1,0 +1,13 @@
+{
+    "folders": [
+		{
+			"path": "../../sudeep/Codes"
+		},
+		{
+			"path": ".."
+		}
+	],
+    "settings": {
+        "liveServer.settings.multiRootWorkspaceName": "Codes"
+    }
+}

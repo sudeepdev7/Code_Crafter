@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="css.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <title>CSS</title>
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+    <link href="learn.css" rel="stylesheet">
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a> </li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <main>
+        <section class="about-section">
+            <h1>CSS</h1>
+        </section>
+        <section class="contentl">
+            <h2>Introduction to CSS</h2>
+            <p>CSS (Cascading Style Sheets) is a language used to describe the presentation of a document written in HTML or XML. CSS describes how elements should be rendered on screen, on paper, in speech, or on other media. It enables the separation of
+                content and design, improving accessibility and flexibility.</p>
+        </section>
+        <section class="contentl">
+            <h2>CSS Structure</h2>
+            <p>CSS rulesets consist of a selector and a declaration block. A declaration block contains one or more declarations separated by semicolons, and each declaration includes a CSS property name and a value, separated by a colon.</p>
+            <div class="example">
+                <h3>Example:</h3>
+                <code>
+                    h1 {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;color: blue;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;font-size: 20px;<br>
+                    }
+                </code>
+            </div>
+        </section>
+        <section class="contentl">
+            <h2>CSS Tags and Attributes</h2>
+            <p>In HTML, CSS can be applied using the <span class="highlight">&lt;style&gt;</span> tag within the <span class="highlight">&lt;head&gt;</span> section or through external stylesheets linked using the <span class="highlight">&lt;link&gt;</span>                tag.</p>
+            <div class="example">
+                <h3>Internal CSS:</h3>
+                <code>
+                    &lt;style&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;h1 {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;color: blue;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;font-size: 20px;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                    &lt;/style&gt;
+                </code>
+                <h3>External CSS:</h3>
+                <code>
+                    &lt;link rel="stylesheet" href="styles.css"&gt;
+                </code>
+            </div>
+        </section>
+        <section class="contentl">
+            <h2>CSS Box Model</h2>
+            <p>The CSS box model describes the rectangular boxes generated for elements in the document tree and consists of: margins, borders, padding, and the content itself.</p>
+            <ul>
+                <li><strong>Content:</strong> The actual content of the box, where text and images appear.</li>
+                <li><strong>Padding:</strong> Clears an area around the content; the padding is transparent.</li>
+                <li><strong>Border:</strong> A border that goes around the padding (if any) and content.</li>
+                <li><strong>Margin:</strong> Clears an area outside the border; the margin is transparent.</li>
+            </ul>
+            <div class="example">
+                <h3>Example:</h3>
+                <code>
+                    .box {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;width: 300px;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;padding: 10px;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;border: 1px solid black;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;margin: 20px;<br>
+                    }
+                </code>
+            </div>
+        </section>
+        <section class="contentl">
+            <h2>CSS Selectors</h2>
+            <p>CSS selectors are used to "select" the elements you want to style. Here are some common types of selectors:</p>
+            <ul>
+                <li><strong>Element Selector:</strong> Selects all elements of a specific type (e.g., <code>p</code> selects all paragraph elements).</li>
+                <li><strong>Class Selector:</strong> Selects elements with a specific class attribute (e.g., <code>.classname</code>).</li>
+                <li><strong>ID Selector:</strong> Selects an element with a specific id attribute (e.g., <code>#idname</code>).</li>
+                <li><strong>Attribute Selector:</strong> Selects elements with a specific attribute (e.g., <code>[type="text"]</code>).</li>
+                <li><strong>Descendant Selector:</strong> Selects elements that are descendants of another element (e.g., <code>div p</code> selects all <code>p</code> elements inside <code>div</code> elements).</li>
+            </ul>
+        </section>
+        <section class="contentl">
+            <h2>CSS Layout Techniques</h2>
+            <p>CSS provides several layout techniques to create responsive and dynamic web designs. Here are some commonly used techniques:</p>
+            <ul>
+                <li><strong>Flexbox:</strong> A layout mode for arranging elements in a flexible container.</li>
+                <li><strong>Grid:</strong> A layout system for creating complex, responsive grid-based designs.</li>
+                <li><strong>Float:</strong> A traditional method for floating elements to the left or right within a container.</li>
+                <li><strong>Positioning:</strong> Allows elements to be positioned relative to their normal position, their containing element, or the viewport.</li>
+            </ul>
+            <div class="example">
+                <h3>Flexbox Example:</h3>
+                <code>
+                    .container {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;display: flex;<br>
+                    }<br>
+                    .item {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;margin: 10px;<br>
+                    }
+                </code>
+                <h3>Grid Example:</h3>
+                <code>
+                    .grid-container {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;display: grid;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;grid-template-columns: auto auto auto;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;gap: 10px;<br>
+                    }<br>
+                    .grid-item {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;border: 1px solid black;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;padding: 20px;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;text-align: center;<br>
+                    }
+                </code>
+            </div>
+        </section>
+        <section class="contentl">
+            <h2>CSS Attributes</h2>
+            <p>CSS attributes define the values for the properties that control the appearance of HTML elements. Some common attributes include:</p>
+            <ul>
+                <li><strong>color:</strong> Sets the color of text. Example: <code>color: red;</code></li>
+                <li><strong>background-color:</strong> Sets the background color of an element. Example: <code>background-color: yellow;</code></li>
+                <li><strong>font-size:</strong> Sets the size of the font. Example: <code>font-size: 16px;</code></li>
+                <li><strong>margin:</strong> Sets the margin outside the border of an element. Example: <code>margin: 10px;</code></li>
+                <li><strong>padding:</strong> Sets the padding inside the border of an element. Example: <code>padding: 10px;</code></li>
+                <li><strong>border:</strong> Sets the border around an element. Example: <code>border: 1px solid #ccc;</code></li>
+            </ul>
+        </section>
+        <section class="contentl">
+            <h2>CSS Features</h2>
+            <p>CSS provides a wide range of features to enhance the presentation of web pages. Some key features include:</p>
+            <ul>
+                <li><strong>Selectors:</strong> Target HTML elements to apply styles.</li>
+                <li><strong>Box Model:</strong> Defines the layout and spacing of elements using properties like margin, border, padding, and content.</li>
+                <li><strong>Flexbox:</strong> A layout mode for arranging elements in a flexible container.</li>
+                <li><strong>Grid:</strong> A layout system for creating complex, responsive grid-based designs.</li>
+                <li><strong>Animations:</strong> Create dynamic visual effects using keyframes and transitions.</li>
+                <li><strong>Media Queries:</strong> Apply styles based on the characteristics of the viewport, such as width and height, enabling responsive design.</li>
+            </ul>
+        </section>
+        <section class="contentl">
+            <h2>CSS Best Practices</h2>
+            <p>To write efficient and maintainable CSS, consider the following best practices:</p>
+            <ul>
+                <li>Use clear and descriptive class names for better readability and maintainability. Example: <code>.header { ... }</code></li>
+                <li>Avoid using inline styles; prefer external or internal stylesheets. Example: <code>&lt;link rel="stylesheet" href="styles.css"&gt;</code></li>
+                <li>Keep stylesheets organized and modular by grouping related styles together. Example: <code>/***** Header Styles *****/</code></li>
+                <li>Utilize CSS variables to store and reuse common values like colors and font sizes. Example: <code>:root { --main-color: #333; }</code></li>
+                <li>Leverage CSS preprocessors like SASS or LESS for advanced features and better code organization. Example: <code>$main-color: #333; body { color: $main-color; }</code></li>
+                <li>Optimize for performance by minimizing the use of complex selectors and reducing the number of reflows and repaints. Example: Avoid using selectors like <code>div span p { ... }</code></li>
+            </ul>
+        </section><br><br>
+        <section class="quizaleart">
+            <h4> Are You an Expert? Check your CSS Knowledge!</h4><br>
+            <button type="button" onclick="css()" title="Play CSS Quiz">Lets Check!</button>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+    <script src="quiz.js"></script>
+</body>
+
+</html>

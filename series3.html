@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" type="image/x-icon" href="./images/series.jpg">
+    <title>Fibonacci Series</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="bodyabout.css" rel="stylesheet">
+    <link href="base.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html">
+                        <div class="logo">CodeCrafters</div>
+                    </a>
+                </li>
+            </ul>
+            <ul>
+                <li><a href="homepage.html#home">Home</a></li>
+                <li><a href="homepage.html#about">About</a></li>
+                <li><a href="homepage.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="about-section">
+            <h1>Fibonacci Series</h1>
+        </section>
+    </main>
+    <section class="print2">
+        <button class="sbutton" onclick="location.href='series3.html'" title="Retry New Seires">Try New Series.</button><br>
+        <script type="text/javascript">
+            var n1 = 0,
+                n2 = 1,
+                next_num, i;
+            var num = parseInt(prompt("Enter the limit for Fibonacci Series"));
+            for (i = 1; i <= num; i++) {
+                document.write(" " + n1);
+                next_num = n1 + n2;
+                n1 = n2;
+                n2 = next_num;
+            }
+        </script>
+    </section><br><br><br>
+    <button class="button2" type="button" onclick="location.href='series.html'" title="Return Series Page">Return to Series?</button>
+    <script src="series.js"></script>
+    <button class="button3" type="button" onclick="showText()">View Explanation</button>
+    <h2 class="here" id="text1" style="display: none;" title="Explanation of the Program">Didn't understand the code? We are here to help you!</h2>
+    <div class="explanation-container">
+        <p class="explanation" id="text" style="display: none;">Explanation: <br> 1.var n1 = 0, n2 = 1, next_num, i; <br> &#8227; n1: This variable is initialized to 0 and represents the first number in the Fibonacci series.
+            <br> &#8227;n2: This variable is initialized to 1 and represents the second number in the Fibonacci series.
+            <br> &#8227;next_num: This variable will store the next number in the Fibonacci series, which is the sum of n1 and n2.
+            <br> &#8227;i: This variable is used as a counter in the for loop to iterate from 1 to the number entered by the user.
+            <br> 2.var num = parseInt(prompt("Enter the limit for Fibonacci Series"));
+            <br> &#8227;This line declares a variable num and assigns it the integer value entered by the user through a prompt. The prompt function displays a dialog box that asks the user to enter a number, and parseInt converts the entered value to
+            an integer. The value of num determines the limit for how many terms of the Fibonacci series will be generated.
+            <br>3. for (i = 1; i
+            <=n um; i++) { ... } This line starts a for loop that will iterate from 1 to the value of num (the number entered by the user). The loop continues as long as i is less than or equal to num, incrementing i by 1 after each iteration. <br>4.document.write(" " + n1); Inside the loop, this line writes the value of n1 to the document, preceded by a space. The document.write function outputs the value directly to the HTML document. Each iteration of the loop prints the next number
+                in the Fibonacci series.
+                <br>5.next_num = n1 + n2; This line calculates the next number in the Fibonacci series by adding n1 and n2, and stores the result in next_num.
+                <br>6.n1 = n2; This line updates the value of n1 to be the current value of n2. This step is necessary for generating the next number in the series.
+                <br>7.n2 = next_num; This line updates the value of n2 to be the current value of next_num. This step is necessary for generating the next number in the series. </p>
+        <img class="explanationimg" id="explanationImage" src="series3.png" alt="Explanation Image" style="display: none;">
+    </div>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CodeCrafters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="https://policies.google.com/privacy?hl=en-US">Privacy Policy</a>
+                <a href="https://policies.google.com/terms?hl=en-US">Terms of Service</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
